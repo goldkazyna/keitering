@@ -1,7 +1,7 @@
 @extends('layouts.app')
 
 @section('title', 'Цены на кейтеринг в Алматы — Ёжик Кейтеринг')
-@section('description', 'Цены на кейтеринг в Алматы: кофе-брейк от 2 500 ₸, фуршет от 6 000 ₸, банкет от 18 000 ₸. Доставка по городу. Заказать: +7 701 267-29-92')
+@section('description', 'Цены на кейтеринг в Алматы: кофе-брейк от 4 800 ₸, фуршет от 6 300 ₸, банкет от 18 000 ₸. Доставка по городу. Заказать: +7 701 267-29-92')
 @section('keywords', 'цены кейтеринг алматы, стоимость фуршета алматы, цены банкет алматы')
 
 @section('content')
@@ -22,7 +22,7 @@
                 <p>
                     Компания «Ёжик Кейтеринг» с 2003 года предоставляет услуги выездного обслуживания в Алматы. 
                     Мы предлагаем конкурентные цены на кейтеринг без скрытых доплат — вы платите только за то, 
-                    что получаете. В стоимость включены доставка, сервировка, обслуживание и уборка.
+                    что получаете. Для пакетов кофе-брейка и фуршета доставка, посуда и обслуживание рассчитываются отдельно.
                 </p>
                 <div class="intro-features">
                     <div class="feature-item">
@@ -58,27 +58,28 @@
 
             <div class="simple-packages">
                 <div class="simple-package-card">
-                    <h3>Стандарт</h3>
-                    <div class="package-price">от 2 800 ₸</div>
+                    <h3>Эконом</h3>
+                    <div class="package-price">4 800 ₸</div>
                     <p class="price-note">за человека</p>
                     <a href="{{ route('almaty.coffee-break') }}" class="package-link">Подробнее →</a>
                 </div>
 
                 <div class="simple-package-card featured">
-            
-                    <h3>Бизнес</h3>
-                    <div class="package-price">от 4 200 ₸</div>
+                    <h3>Стандарт</h3>
+                    <div class="package-price">6 500 ₸</div>
                     <p class="price-note">за человека</p>
                     <a href="{{ route('almaty.coffee-break') }}" class="package-link">Подробнее →</a>
                 </div>
 
                 <div class="simple-package-card">
                     <h3>Премиум</h3>
-                    <div class="package-price">от 6 530 ₸</div>
+                    <div class="package-price">8 500 ₸</div>
                     <p class="price-note">за человека</p>
                     <a href="{{ route('almaty.coffee-break') }}" class="package-link">Подробнее →</a>
                 </div>
             </div>
+
+            <p class="packages-note">Минимальный заказ — 20 человек. Доставка, посуда, сервировка и работа официантов рассчитываются отдельно. В пакетах «Эконом» и «Стандарт» чай и кофе подаются на общий стол.</p>
         </div>
     </section>
 
@@ -99,35 +100,37 @@
             <div class="detailed-packages">
                 <div class="detailed-package-card">
                     <div class="package-header-small">
-                        <h3>Комфорт</h3>
-                        <div class="package-price-small">10 000 ₸</div>
+                        <h3>Эконом</h3>
+                        <div class="package-price-small">6 300 ₸</div>
                     </div>
                     <ul class="package-list-compact">
+                        <li>Канапе с курицей и черри — 1 шт.</li>
+                        <li>Брускетта с моцареллой и черри — 1 шт.</li>
+                        <li>Мини-сэндвич с курицей или мини-круассан с сёмгой — 1 шт.</li>
+                        <li>Самса с мясом — 1 шт.</li>
+                        <li>Профитроли со взбитыми сливками — 1 порция</li>
                         <li>Чай, кофе</li>
-                        <li>Вода, безалкогольные напитки (не менее 2-х видов)</li>
-                        <li>Фуршетные салаты (2 вида)</li>
-                        <li>Холодные закуски / канапе (3 вида)</li>
-                        <li>Горячие закуски (1 вид)</li>
-                        <li>Десерты / выпечка (2 вида)</li>
-                        <li>Сезонные фрукты и ягоды</li>
+                        <li>Питьевая вода, 0,5 л</li>
                     </ul>
                     <a href="{{ route('almaty.furshet') }}" class="package-btn-small">Заказать</a>
                 </div>
 
                 <div class="detailed-package-card featured">
-      
                     <div class="package-header-small">
-                        <h3>Бизнес</h3>
-                        <div class="package-price-small">15 000 ₸</div>
+                        <h3>Стандарт</h3>
+                        <div class="package-price-small">8 500 ₸</div>
                     </div>
                     <ul class="package-list-compact">
-                        <li>Чай, кофе</li>
-                        <li>Вода, безалкогольные напитки (не менее 3-х видов)</li>
-                        <li>Фуршетные салаты (3 вида)</li>
-                        <li>Холодные закуски / канапе (5 видов)</li>
-                        <li>Горячие закуски (2 вида)</li>
-                        <li>Десерты / выпечка (3 вида)</li>
-                        <li>Сезонные фрукты и ягоды</li>
+                        <li>Канапе «Капрезе» — 1 шт.</li>
+                        <li>Канапе с сёмгой и фетой — 1 шт.</li>
+                        <li>Брускетта с ростбифом — 1 шт.</li>
+                        <li>Мини-киш с курицей и шампиньонами — 1 шт.</li>
+                        <li>Круассан-сэндвич с ростбифом или куриной грудкой в панировке</li>
+                        <li>Профитроли со взбитыми сливками</li>
+                        <li>Фруктовый стаканчик</li>
+                        <li>Чай или кофе — 1 порция на выбор</li>
+                        <li>Питьевая вода, 0,5 л — 1 бутылка</li>
+                        <li>Яблочный и апельсиновый сок</li>
                     </ul>
                     <a href="{{ route('almaty.furshet') }}" class="package-btn-small">Заказать</a>
                 </div>
@@ -135,21 +138,28 @@
                 <div class="detailed-package-card">
                     <div class="package-header-small">
                         <h3>Премиум</h3>
-                        <div class="package-price-small">20 000 ₸</div>
+                        <div class="package-price-small">12 000 ₸</div>
                     </div>
+                    <p class="package-note">Количество указано на 20 гостей</p>
                     <ul class="package-list-compact">
-                        <li>Чай, кофе, вода, безалкогольные напитки (не менее 3-х видов)</li>
-                        <li>Салаты (3 вида)</li>
-                        <li>Холодные закуски / канапе (4 вида)</li>
-                        <li>Горячие закуски (2 вида)</li>
-                        <li>Горячие блюда (2 вида)</li>
-                        <li>Гарниры (2 вида)</li>
-                        <li>Выпечка (1 вид)</li>
-                        <li>Десерты (2 вида)</li>
+                        <li>Канапе с сёмгой и фетой — 20 шт.</li>
+                        <li>Креветка в песочной тарталетке — 20 шт.</li>
+                        <li>Брускетта с ростбифом — 20 шт.</li>
+                        <li>Брускетта с моцареллой и томатами черри — 20 шт.</li>
+                        <li>Мини-круассан с сёмгой — 15 шт.</li>
+                        <li>Мини-киш с курицей и шампиньонами — 15 шт.</li>
+                        <li>Мини-десерт в стаканчике — 15 шт.</li>
+                        <li>Фруктовый стаканчик — 15 шт.</li>
+                        <li>Чай — 15 порций, кофе — 15 порций</li>
+                        <li>Вода Samal в стеклянной бутылке, 0,5 л — 20 шт.</li>
+                        <li>Сок Rich, 200 мл — 10 шт.</li>
+                        <li>Coca-Cola в стеклянной бутылке, 250 мл — 10 шт.</li>
                     </ul>
                     <a href="{{ route('almaty.furshet') }}" class="package-btn-small">Заказать</a>
                 </div>
             </div>
+
+            <p class="packages-note">Минимальный заказ — от 20 человек. Доставка, посуда, сервировка и работа персонала рассчитываются отдельно. В пакете «Эконом» чай и кофе распределяются 50/50, мини-сэндвичи с курицей и круассаны с сёмгой — поровну между гостями.</p>
         </div>
     </section>
 
@@ -232,7 +242,7 @@
     <!-- Дополнительная информация -->
     <section class="pricing-info">
         <div class="main">
-            <h2>Что входит в стоимость</h2>
+            <h2>Организуем мероприятие под ключ</h2>
             <div class="info-grid">
                 <div class="info-card">
                     <h4>Доставка и логистика</h4>
@@ -479,7 +489,33 @@
     box-shadow: 0 5px 15px rgba(26, 56, 83, 0.3);
 }
 
+.package-note {
+    font-size: 14px;
+    color: #1A3853;
+    font-weight: 600;
+    padding: 20px 20px 0;
+    margin: 0;
+}
+
+.packages-note {
+    text-align: center;
+    font-size: 15px;
+    color: #666;
+    line-height: 1.6;
+    max-width: 900px;
+    margin: 40px auto 0;
+}
+
 /* Детальные пакеты (Фуршет, Банкет) */
+.detailed-package-card {
+    display: flex;
+    flex-direction: column;
+}
+
+.detailed-package-card .package-btn-small {
+    margin-top: auto;
+}
+
 .detailed-packages {
     display: grid;
     grid-template-columns: repeat(3, 1fr);

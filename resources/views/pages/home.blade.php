@@ -184,7 +184,7 @@
                 </div>
                 <div class="priceSevices">
                     <span class="priceSevicesTitle">Цена от:</span>
-                    <h2 class="priceSevicesAbout">2 800 тг/чел</h2>
+                    <h2 class="priceSevicesAbout">4 800 тг/чел</h2>
                 </div>
                 <a class="servicesLinksText" href="/uslugi/coffee-break">
                 <div class="servicesLinks">
@@ -203,7 +203,7 @@
                 </div>
                 <div class="priceSevices">
                     <span class="priceSevicesTitle">Цена от:</span>
-                    <h2 class="priceSevicesAbout">4 300 тг/чел</h2>
+                    <h2 class="priceSevicesAbout">6 300 тг/чел</h2>
                 </div>
                 <a class="servicesLinksText" href="/uslugi/furshet">
                     <div class="servicesLinks">
@@ -262,10 +262,9 @@
             <h2 class="textCardPriceTitle">Фуршет</h2>
             <div>
                 <ul>
-                    <li>Стандарт — от 4 300 тг/чел</li>
-                    <li>Бизнес — от 6 150 тг/чел</li>
-                    <li>Премиум — от 9 300 тг/чел</li>
-                    <li>Готовые сеты — от 9 000 тг/чел</li>
+                    <li>Эконом — 6 300 тг/чел</li>
+                    <li>Стандарт — 8 500 тг/чел</li>
+                    <li>Премиум — 12 000 тг/чел</li>
                 </ul>
             </div>
         </div>
@@ -280,9 +279,9 @@
                 <h2 class="textCardPriceTitle">Кофе - брейк</h2>
                 <div>
                     <ul>
-                        <li>Стандарт — от 2 800 тг/чел</li>
-                        <li>Бизнес — от 4 200 тг/чел</li>
-                        <li>Премиум — от 6 530 тг/чел</li>
+                        <li>Эконом — 4 800 тг/чел</li>
+                        <li>Стандарт — 6 500 тг/чел</li>
+                        <li>Премиум — 8 500 тг/чел</li>
                     </ul>
                 </div>
             </div>
@@ -310,7 +309,7 @@
         </div>
     </div>
 
-    <p class="textPrice">Варианты меню представлены для примера из расчета на 50 человек. <br>
+    <p class="textPrice">Минимальный заказ пакетов кофе-брейка и фуршета — от 20 человек. Доставка, посуда и обслуживание рассчитываются отдельно. <br>
         Менеджеры подберут меню под любые ваши пожелания на любое количество гостей.</p>
 
 

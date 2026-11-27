@@ -1,7 +1,7 @@
 @extends('layouts.app')
 
 @section('title', 'Кофе-брейк в Астане - Ёжик кейтеринг')
-@section('description', 'Организуем изысканные кофе-брейки в Астане для конференций, семинаров, деловых встреч. Три формата: Стандарт, Бизнес, Премиум.')
+@section('description', 'Организуем изысканные кофе-брейки в Астане для конференций, семинаров, деловых встреч. Три пакета: Эконом, Стандарт, Премиум — от 4 800 ₸ на человека.')
 @section('keywords', 'кофе брейк астана, кофе брейк на мероприятие, организация кофе брейка, кейтеринг астана')
 
 @section('content')
@@ -48,23 +48,23 @@
     <section class="service-formats">
         <div class="main">
             <h2>Форматы и длительность</h2>
-            <p class="section-subtitle">Мы предлагаем три готовых формата, адаптированных по уровню и бюджету:</p>
+            <p class="section-subtitle">Мы предлагаем три готовых пакета, адаптированных по уровню и бюджету:</p>
             
             <div class="formats-grid">
                 <div class="format-card">
-                    <h3>Стандартный</h3>
-                    <p>Классический набор напитков и десертов, формат «без излишеств», но с качеством.</p>
+                    <h3>Эконом</h3>
+                    <p>Практичное решение для деловых встреч, конференций, семинаров и корпоративных мероприятий.</p>
                 </div>
                 
                 <div class="format-card featured">
                     <div class="badge">Популярный</div>
-                    <h3>Бизнес</h3>
-                    <p>Дополнительно фрукты, снеки, лёгкие сэндвичи или канапе, чуть более просторная сервировка.</p>
+                    <h3>Стандарт</h3>
+                    <p>Вкусный и разнообразный кофе-брейк для деловых встреч, конференций, семинаров и корпоративных мероприятий.</p>
                 </div>
                 
                 <div class="format-card">
                     <h3>Премиум</h3>
-                    <p>Высокий уровень: авторские десерты, безглютеновые и/или веган-опции, индивидуальные решения.</p>
+                    <p>Изысканный кофе-брейк для деловых переговоров, VIP-встреч, презентаций, конференций и корпоративных мероприятий.</p>
                 </div>
             </div>
             
@@ -179,7 +179,7 @@
     <section class="service-packages">
         <div class="main">
             <h2>Пакеты-предложения</h2>
-            <p class="section-subtitle">Готовые решения, которые можно подстроить под ваш бюджет</p>
+            <p class="section-subtitle">Готовые решения с фиксированной ценой на человека</p>
             
             <div class="packages-grid">
                 <div class="package-card">
@@ -189,11 +189,20 @@
                             <path d="M6 1v4M10 1v4M14 1v4" stroke="white" stroke-width="2" stroke-linecap="round"/>
                         </svg>
                     </div>
-                    <h3>Стандарт</h3>
-                    <p class="package-desc">Напитки + выпечка/десерты</p>
-                    <a href="{{ route('kontakty') }}" class="package-btn">Узнать цену</a>
+                    <h3>Эконом</h3>
+                    <div class="package-price">4 800 ₸</div>
+                    <p class="package-price-note">на человека</p>
+                    <ul class="package-list">
+                        <li>Мини-самса с курицей — 1 шт.</li>
+                        <li>Мини-борек с моцареллой (30 г) — 1 шт.</li>
+                        <li>Блинчик с творогом — 1 шт.</li>
+                        <li>Печенье ассорти — 40 г</li>
+                        <li>Чай или кофе — 1 порция на выбор</li>
+                        <li>Вода Samal без газа — 0,5 л</li>
+                    </ul>
+                    <a href="{{ route('kontakty') }}" class="package-btn">Заказать</a>
                 </div>
-                
+
                 <div class="package-card featured">
                     <div class="badge">Популярный</div>
                     <div class="package-icon">
@@ -202,11 +211,21 @@
                             <path d="M12 6v6l4 2" stroke="white" stroke-width="2" stroke-linecap="round"/>
                         </svg>
                     </div>
-                    <h3>Бизнес</h3>
-                    <p class="package-desc">Стандарт + фрукты, снеки, канапе</p>
-                    <a href="{{ route('kontakty') }}" class="package-btn">Узнать цену</a>
+                    <h3>Стандарт</h3>
+                    <div class="package-price">6 500 ₸</div>
+                    <p class="package-price-note">на человека</p>
+                    <ul class="package-list">
+                        <li>Мини-самса с мясом — 1 шт.</li>
+                        <li>Мини-киш с курицей и шампиньонами (35 г) — 1 шт.</li>
+                        <li>Мини-сэндвич с куриной грудкой — 1 шт.</li>
+                        <li>Фруктовый стаканчик — 1 шт.</li>
+                        <li>Печенье «Мадлен» (40 г) — 1 порция</li>
+                        <li>Чай и кофе</li>
+                        <li>Вода Samal без газа (0,5 л) — 1 бутылка</li>
+                    </ul>
+                    <a href="{{ route('kontakty') }}" class="package-btn">Заказать</a>
                 </div>
-                
+
                 <div class="package-card">
                     <div class="package-icon">
                         <svg width="50" height="50" viewBox="0 0 24 24" fill="none">
@@ -214,10 +233,24 @@
                         </svg>
                     </div>
                     <h3>Премиум</h3>
-                    <p class="package-desc">Полный комплекс с индивидуальными опциями</p>
-                    <a href="{{ route('kontakty') }}" class="package-btn">Узнать цену</a>
+                    <div class="package-price">8 500 ₸</div>
+                    <p class="package-price-note">на человека</p>
+                    <ul class="package-list">
+                        <li>Мини-круассан с лососем и сливочным сыром — 1 шт.</li>
+                        <li>Мини-киш с курицей и шампиньонами — 1 шт.</li>
+                        <li>Канапе «Капрезе» — 1 шт.</li>
+                        <li>Брускетта с ростбифом — 1 шт.</li>
+                        <li>Фруктовый стаканчик — 1 шт.</li>
+                        <li>Мини-десерт в стаканчике — 1 шт.</li>
+                        <li>Кофе — 1 порция</li>
+                        <li>Чай — 1 порция</li>
+                        <li>Вода Samal без газа, стеклянная бутылка 0,5 л — 1 шт.</li>
+                    </ul>
+                    <a href="{{ route('kontakty') }}" class="package-btn">Заказать</a>
                 </div>
             </div>
+
+            <p class="packages-note">Минимальный заказ — 20 человек. Доставка, посуда, сервировка и работа официантов рассчитываются отдельно. В пакетах «Эконом» и «Стандарт» чай и кофе подаются на общий стол.</p>
         </div>
     </section>
 
@@ -236,7 +269,7 @@
                         </svg>
                     </div>
                     <h4>Минимальное количество гостей</h4>
-                    <p>От 10 человек</p>
+                    <p>От 20 человек</p>
                 </div>
                 
                 <div class="info-item">
@@ -246,8 +279,8 @@
                             <path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
                         </svg>
                     </div>
-                    <h4>Что входит в стоимость</h4>
-                    <p>Доставка, установка и уборка, оборудование (кофемашина, посуда, столы, скатерти), профессиональный персонал</p>
+                    <h4>Оплачивается отдельно</h4>
+                    <p>Доставка, посуда и сервировка, работа официантов — рассчитываются индивидуально в зависимости от количества гостей и условий мероприятия</p>
                 </div>
                 
                 <div class="info-item">
@@ -719,6 +752,66 @@ h2 {
 .package-btn:hover {
     transform: translateY(-2px);
     box-shadow: 0 5px 15px rgba(26, 56, 83, 0.3);
+}
+
+.package-card {
+    display: flex;
+    flex-direction: column;
+}
+
+.package-card .package-price {
+    font-size: 34px;
+    color: #50667E;
+    font-weight: 700;
+}
+
+.package-price-note {
+    font-size: 15px;
+    color: #666;
+    margin-bottom: 20px;
+}
+
+.package-list {
+    list-style: none;
+    padding: 0;
+    margin: 0 0 25px;
+    text-align: left;
+}
+
+.package-list li {
+    padding: 10px 0 10px 25px;
+    position: relative;
+    font-size: 15px;
+    color: #666;
+    border-bottom: 1px solid #f0f0f0;
+    line-height: 1.5;
+}
+
+.package-list li:last-child {
+    border-bottom: none;
+}
+
+.package-list li::before {
+    content: '✓';
+    position: absolute;
+    left: 0;
+    color: #50667E;
+    font-weight: 700;
+    font-size: 18px;
+}
+
+.package-card .package-btn {
+    margin-top: auto;
+    align-self: center;
+}
+
+.packages-note {
+    text-align: center;
+    font-size: 15px;
+    color: #666;
+    line-height: 1.6;
+    max-width: 900px;
+    margin: 40px auto 0;
 }
 
 /* Информация с иконками */
