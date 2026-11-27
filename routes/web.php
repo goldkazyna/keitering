@@ -194,6 +194,7 @@ Route::prefix('admin')->name('admin.')->group(function () {
         Route::get('/dashboard', function () {
             return view('admin.dashboard');
         })->name('dashboard');
+		Route::post('/news/import-seo', [App\Http\Controllers\Admin\NewsController::class, 'importSeo'])->name('news.import-seo');
 		Route::resource('news', App\Http\Controllers\Admin\NewsController::class);
 	// CRUD для портфолио
 		Route::resource('portfolio-categories', App\Http\Controllers\Admin\PortfolioCategoryController::class);

@@ -10,6 +10,10 @@
             </svg>
             Добавить новость
         </a>
+        <form action="{{ route('admin.news.import-seo') }}" method="POST" onsubmit="return confirm('Загрузить подготовленные SEO-статьи? Уже существующие статьи не изменятся.')">
+            @csrf
+            <button type="submit" class="btn-primary" style="border:none;cursor:pointer;">Загрузить SEO-статьи</button>
+        </form>
     </div>
 
     @if(session('success'))

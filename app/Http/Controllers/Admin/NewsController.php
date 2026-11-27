@@ -111,6 +111,18 @@ class NewsController extends Controller
         return redirect()->route('admin.news.index')->with('success', 'Новость успешно удалена!');
     }
 
+    // Загрузка подготовленных SEO-статей (для хостинга без консоли)
+    public function importSeo()
+    {
+        $seeder = new \Database\Seeders\BlogArticlesSeeder();
+        $seeder->run();
+
+        return redirect()->route('admin.news.index')->with(
+            'success',
+            "SEO-статьи загружены: добавлено {$seeder->created}, пропущено (уже есть) {$seeder->skipped}."
+        );
+    }
+
     /**
      * Загрузка изображения с копированием в public/storage
      */

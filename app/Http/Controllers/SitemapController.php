@@ -100,7 +100,7 @@ class SitemapController extends Controller
     {
         $urls = [];
 
-        $articles = News::where('is_published', true)
+        $articles = News::published()
             ->orderBy('published_at', 'desc')
             ->get();
 

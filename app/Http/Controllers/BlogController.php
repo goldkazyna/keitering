@@ -20,8 +20,8 @@ class BlogController extends Controller
     // Отдельная страница новости
     public function show($slug)
     {
-        $article = News::where('slug', $slug)
-            ->where('is_published', true)
+        $article = News::published()
+            ->where('slug', $slug)
             ->firstOrFail();
         
         // Похожие новости (последние 3, кроме текущей)
